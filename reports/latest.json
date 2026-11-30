@@ -1,21 +1,21 @@
 {
-  "started_at": "2026-11-23T20:14:11.154165+00:00",
-  "finished_at": "2026-11-23T20:14:32.586752+00:00",
+  "started_at": "2026-11-30T21:25:50.767186+00:00",
+  "finished_at": "2026-11-30T21:26:12.057044+00:00",
   "complete": true,
-  "total_downloads": 2204073,
-  "observed_downloads": 2204073,
+  "total_downloads": 2213161,
+  "observed_downloads": 2213161,
   "subtotals": {
     "pypi": {
       "packages": 56,
       "counted": 56,
       "complete": true,
-      "observed_downloads": 1530702
+      "observed_downloads": 1538967
     },
     "cran": {
       "packages": 9,
       "counted": 9,
       "complete": true,
-      "observed_downloads": 673371
+      "observed_downloads": 674194
     }
   },
   "packages": [
@@ -26,14 +26,14 @@
       "evidence": "https://cran.r-project.org/src/contrib/Archive/abbyyR/",
       "note": "Archived CRAN package; historical downloads included.",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/abbyyR",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/abbyyR",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 71942,
+      "downloads": 71963,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:12.792639+00:00",
-      "response_sha256": "a90821d54fdb8610fee5a5856acb1b8b4ca938f8648df7bfb5f7ebec8ae695ea"
+      "fetched_at": "2026-11-30T21:25:51.955882+00:00",
+      "response_sha256": "9b6faef9f2a4686ca664e293dfee64c97b0eb3c4016122aac72d496dae3850aa"
     },
     {
       "ecosystem": "cran",
@@ -42,14 +42,14 @@
       "evidence": "https://cran.r-project.org/src/contrib/Archive/aws.alexa/",
       "note": "Archived CRAN package; historical downloads included.",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/aws.alexa",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/aws.alexa",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 274418,
+      "downloads": 274439,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:14.113478+00:00",
-      "response_sha256": "1430e085287a1ac1c49829b79d2ed824219a9d71bbe8ad10f17626cd2d1e537d"
+      "fetched_at": "2026-11-30T21:25:53.195292+00:00",
+      "response_sha256": "3b8b91e65f988b7dbbefa1f9b04e78f516f7281a93eacfb609665e4d126367d7"
     },
     {
       "ecosystem": "cran",
@@ -58,14 +58,14 @@
       "evidence": "https://cran.r-project.org/src/contrib/Archive/captr/",
       "note": "Archived CRAN package; historical downloads included.",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/captr",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/captr",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 46028,
+      "downloads": 46055,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:15.355645+00:00",
-      "response_sha256": "80cd58e9f31b8cfacec84e3a4a10b8240628150d11445ea7b2156d6651c17d1d"
+      "fetched_at": "2026-11-30T21:25:54.423758+00:00",
+      "response_sha256": "37be1c4f78e4dfcfad587b4cf53a598e6a70bc67615ea760ca152123d69dff62"
     },
     {
       "ecosystem": "cran",
@@ -74,14 +74,14 @@
       "evidence": "https://cran.r-project.org/src/contrib/Archive/clarifai/",
       "note": "Archived CRAN package; historical downloads included.",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/clarifai",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/clarifai",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 46598,
+      "downloads": 46625,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:16.507325+00:00",
-      "response_sha256": "1107326f9bde6a4896a45aca57fd773af3fbeb142a944f5dfa4a5e530cc3e64d"
+      "fetched_at": "2026-11-30T21:25:55.664732+00:00",
+      "response_sha256": "4cbc4982b4b0458ad862222722d1a9f15ee3c571b483372904ef4f88c36110f3"
     },
     {
       "ecosystem": "cran",
@@ -90,14 +90,14 @@
       "evidence": "https://cran.r-project.org/web/packages/guess/index.html",
       "note": "",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/guess",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/guess",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 34241,
+      "downloads": 34336,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:17.569068+00:00",
-      "response_sha256": "b6a979c10fcc09542ad77cfe6fb557e54bd6bdc16cd4c9ca41d146f379b74c33"
+      "fetched_at": "2026-11-30T21:25:56.480770+00:00",
+      "response_sha256": "4b7c35599ab106d39f9833c917f0662b0ece760126e4001baac009e72e48ccf3"
     },
     {
       "ecosystem": "cran",
@@ -106,14 +106,14 @@
       "evidence": "https://cran.r-project.org/web/packages/rdomains/index.html",
       "note": "",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/rdomains",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/rdomains",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 24102,
+      "downloads": 24234,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:18.153092+00:00",
-      "response_sha256": "7cbda31f475bff1063fb1157ab90f2f52ba98b5653552f158180174eea50e338"
+      "fetched_at": "2026-11-30T21:25:57.243035+00:00",
+      "response_sha256": "5cc7a5bdeadd262f4e1a6d6e5d4d7bfd6b25dcaa7fbc19bc0da941c91aa32522"
     },
     {
       "ecosystem": "cran",
@@ -122,14 +122,14 @@
       "evidence": "https://cran.r-project.org/web/packages/tuber/index.html",
       "note": "",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/tuber",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/tuber",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 111773,
+      "downloads": 111947,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:19.616796+00:00",
-      "response_sha256": "8a8ab4ed0172583100088725cda38a8b45d956d8b81ebeab0f75876d5ddd8a78"
+      "fetched_at": "2026-11-30T21:25:58.154737+00:00",
+      "response_sha256": "de7d44bb8aecbbb29ef83397c9f3e60a6c17af09ea2d9b082d669ca786846b50"
     },
     {
       "ecosystem": "cran",
@@ -138,14 +138,14 @@
       "evidence": "https://cran.r-project.org/web/packages/tubern/index.html",
       "note": "",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/tubern",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/tubern",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 29136,
+      "downloads": 29244,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:19.841021+00:00",
-      "response_sha256": "53ade59cfbc7e2b40fbc10fca91ac2feeeb705097a109aaa4a8a17eebd08ee27"
+      "fetched_at": "2026-11-30T21:25:58.290913+00:00",
+      "response_sha256": "1ce3240c626dd83b4607d4f97cc7d3545991abcd7acf9617ec0656ec1d946a26"
     },
     {
       "ecosystem": "cran",
@@ -154,14 +154,14 @@
       "evidence": "https://cran.r-project.org/web/packages/virustotal/index.html",
       "note": "",
       "source": "cranlogs",
-      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-22/virustotal",
+      "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/virustotal",
       "coverage_start": "2012-10-01",
-      "coverage_end": "2026-11-22",
+      "coverage_end": "2026-11-29",
       "coverage": "RStudio CRAN mirror logs",
-      "downloads": 35133,
+      "downloads": 35351,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:20.535046+00:00",
-      "response_sha256": "a89097bb4e710be2b70f0d97b0e2ebf3f501e725c538d344a6555180a678e2aa"
+      "fetched_at": "2026-11-30T21:25:58.505105+00:00",
+      "response_sha256": "b9415a3287069b1a4875ba846693227af40960456a6386d9f4fa58261fac48c6"
     },
     {
       "ecosystem": "pypi",
@@ -174,10 +174,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 26014,
+      "downloads": 26158,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:20.903272+00:00",
-      "response_sha256": "32503f5c8d29264044e5d68166b12ff8fe4cd520efb9e6674298b2bfbcabd5bb"
+      "fetched_at": "2026-11-30T21:25:58.922127+00:00",
+      "response_sha256": "fb60f6182291a46de0e7f502b3cec50d9dd8d511ee5a9571f958f25d42d75e87"
     },
     {
       "ecosystem": "pypi",
@@ -190,10 +190,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 3739,
+      "downloads": 3855,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:21.144466+00:00",
-      "response_sha256": "1a47bb0c925d86d556d33490768dd9f4411a99f56b311e963fc31282d379a45e"
+      "fetched_at": "2026-11-30T21:25:59.315740+00:00",
+      "response_sha256": "19b8910f38306eb3a666f7c33dac293cf9a306a7b224363927f84731a586b4bf"
     },
     {
       "ecosystem": "pypi",
@@ -206,10 +206,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 3588,
+      "downloads": 3972,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:21.365635+00:00",
-      "response_sha256": "9d118a9441a978921083320fd4ff0e53e9357a09f587f8fe8f7df98fac0a74f9"
+      "fetched_at": "2026-11-30T21:25:59.706612+00:00",
+      "response_sha256": "6a11fcb51ea0825f2bf96c7266c8dc9c3d881d42c8bd46f54cba703e9759c21b"
     },
     {
       "ecosystem": "pypi",
@@ -222,10 +222,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 44616,
+      "downloads": 45189,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:21.559843+00:00",
-      "response_sha256": "fb896d7f2a271fa3a8d51b917f697ad26d97fa29680e764c45a13cd2ce898dc4"
+      "fetched_at": "2026-11-30T21:26:00.070301+00:00",
+      "response_sha256": "99049b37f3fffd9331714efd16da8eb51dc76136e0d107be1492c6cc024eb5fb"
     },
     {
       "ecosystem": "pypi",
@@ -238,10 +238,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 738970,
+      "downloads": 739701,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:21.790629+00:00",
-      "response_sha256": "93a4e64df6c73439059c3ae5befd56941efc0a86e0bdb14d00f56e9f54522e12"
+      "fetched_at": "2026-11-30T21:26:00.440496+00:00",
+      "response_sha256": "d9c77a33728b09f82b6320ace46e25068f78ddf60afe2647320ad9f05c551f7d"
     },
     {
       "ecosystem": "pypi",
@@ -254,10 +254,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 39730,
+      "downloads": 40473,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:21.991555+00:00",
-      "response_sha256": "547e700966fe1feced0d7ccda7392cb7a97331301780320b1e3082f42eee1a7e"
+      "fetched_at": "2026-11-30T21:26:00.650505+00:00",
+      "response_sha256": "40bfcd06b80b61e7bbd91ca2753cf4540f2b20be8363a95a420b4396660844e2"
     },
     {
       "ecosystem": "pypi",
@@ -270,10 +270,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 3538,
+      "downloads": 3631,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:22.191930+00:00",
-      "response_sha256": "3eb1c60168d5cf11c5e44485fd96531e58ad988e326a7a47fec7234ab604f70e"
+      "fetched_at": "2026-11-30T21:26:00.860754+00:00",
+      "response_sha256": "c0413964b124871d788fc8eee18e9b855395db45a1df82baa4f0494b1039a783"
     },
     {
       "ecosystem": "pypi",
@@ -286,10 +286,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 7549,
+      "downloads": 7711,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:22.428368+00:00",
-      "response_sha256": "5b8a6df19c9d16b3b6446f3a5b2f464b8964811cbbbe6c15a743ecdb19b2174a"
+      "fetched_at": "2026-11-30T21:26:01.083515+00:00",
+      "response_sha256": "d974f7f47872efd7950345d57f740f1709e59cb51e2b58496327efb31d10817c"
     },
     {
       "ecosystem": "pypi",
@@ -302,10 +302,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 890,
+      "downloads": 946,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:22.625796+00:00",
-      "response_sha256": "73b042251b8b12473d78e283160140bc8c0abdddef147b784bce5a6020d43452"
+      "fetched_at": "2026-11-30T21:26:01.482516+00:00",
+      "response_sha256": "1b5679d3c25e3b454f64248fd8c6b72309e3b85bd998c46771433da0d78a8654"
     },
     {
       "ecosystem": "pypi",
@@ -318,10 +318,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 24370,
+      "downloads": 24536,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:22.865036+00:00",
-      "response_sha256": "a469080db2c94084adb168b7e87f2dadea3015bab9c63785f206ab67de485c5b"
+      "fetched_at": "2026-11-30T21:26:01.703597+00:00",
+      "response_sha256": "00e61a1650556154e7322369d3f80da45f4426fc25acdfba9af62ecf204e98d9"
     },
     {
       "ecosystem": "pypi",
@@ -334,10 +334,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 674,
+      "downloads": 706,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:23.089611+00:00",
-      "response_sha256": "42b77b1be97fe59761b9847ff6540dd02f0489f159295d47960ceba63a838801"
+      "fetched_at": "2026-11-30T21:26:01.909055+00:00",
+      "response_sha256": "323057ef077f0e937898063138bd1d5a3e734c90dfa2d5bd2f5894bbd01e7242"
     },
     {
       "ecosystem": "pypi",
@@ -350,10 +350,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 23858,
+      "downloads": 23897,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:23.287183+00:00",
-      "response_sha256": "830ce64008a51168c9b820fa83843fb119dd6719891802a09c1fe4ac60ed1873"
+      "fetched_at": "2026-11-30T21:26:02.125679+00:00",
+      "response_sha256": "a3e675ca4debcb0195e8fc56ab1e77f41f51def318c38a5625dae7194eb81c4b"
     },
     {
       "ecosystem": "pypi",
@@ -366,10 +366,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 2401,
+      "downloads": 2452,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:23.485593+00:00",
-      "response_sha256": "47f86e5a1af2fa15e87909273169a49ceed747f4bfd592f4dc752f294b4bdf69"
+      "fetched_at": "2026-11-30T21:26:02.352901+00:00",
+      "response_sha256": "69db8167fbfd501a3d628f2af0958dc085350ba3655f6c37e75b3f48e3c36c1c"
     },
     {
       "ecosystem": "pypi",
@@ -382,10 +382,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 4146,
+      "downloads": 4243,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:23.686832+00:00",
-      "response_sha256": "e720f384f78b62dcb47e1baf378d58efb357976becf55171b49d4b763e94a419"
+      "fetched_at": "2026-11-30T21:26:02.572915+00:00",
+      "response_sha256": "c17bc711376048395cc528ade01530096d81ae540566da3d96d0b3118fe525ae"
     },
     {
       "ecosystem": "pypi",
@@ -398,10 +398,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 4096,
+      "downloads": 4175,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:23.883839+00:00",
-      "response_sha256": "f4f71492314d28450eced206fa2b7908d9d336664b9439d33bee17ec7475022f"
+      "fetched_at": "2026-11-30T21:26:02.792366+00:00",
+      "response_sha256": "b7b9e68d8d6bce9140aa29b4b00a8d1e70de65f724d674225b2c85ced518c15a"
     },
     {
       "ecosystem": "pypi",
@@ -414,10 +414,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 12016,
+      "downloads": 12084,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:24.112053+00:00",
-      "response_sha256": "8df4277eccbdcefe6226bdff57cb1d3c00e85384ee25ffe663e1459e90bf3e6f"
+      "fetched_at": "2026-11-30T21:26:03.212013+00:00",
+      "response_sha256": "35b4932d45ce81b06f2aaf92c4e6c58ff3dc0a8b6a4773aff316e9f7151236d2"
     },
     {
       "ecosystem": "pypi",
@@ -430,10 +430,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 49319,
+      "downloads": 49645,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:24.309015+00:00",
-      "response_sha256": "605bd8c762ded189dac20cec58b983b713ab08367a6f458aac7fc704d2407e75"
+      "fetched_at": "2026-11-30T21:26:03.447985+00:00",
+      "response_sha256": "5dcca053a9218def9e38b03911e16e122b6142a69f2c122b7b8de04084d95982"
     },
     {
       "ecosystem": "pypi",
@@ -446,10 +446,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 21665,
+      "downloads": 21827,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:24.536671+00:00",
-      "response_sha256": "69c6188a24c5dec5568ccec58b035a7c3747d806cb3dd0ba76629581be4d992f"
+      "fetched_at": "2026-11-30T21:26:03.669247+00:00",
+      "response_sha256": "e83afdc785ce58a57285ef5362a2f1812f6e8f34a28242c6e21ff395317a9765"
     },
     {
       "ecosystem": "pypi",
@@ -462,10 +462,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 36790,
+      "downloads": 36832,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:24.746184+00:00",
-      "response_sha256": "dfaf238040978f340239faff43b0fdaba7bad9bbce3470e72918d94818db505e"
+      "fetched_at": "2026-11-30T21:26:03.878549+00:00",
+      "response_sha256": "d622a8f6466a95ab40896cb8beb6189b29bb87ba95c87e988fe71201dfdb7bb5"
     },
     {
       "ecosystem": "pypi",
@@ -478,10 +478,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 37839,
+      "downloads": 38014,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:24.964164+00:00",
-      "response_sha256": "8c9a072dc362c22d6cd7771984e9588677a4103cad566c6016fb39d5e6e7cdb8"
+      "fetched_at": "2026-11-30T21:26:04.100006+00:00",
+      "response_sha256": "b31467c70e6ec7833aed50a313cb344a6dd5c4dcbda12476d1603f491af4845b"
     },
     {
       "ecosystem": "pypi",
@@ -494,10 +494,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 11556,
+      "downloads": 11734,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:25.186208+00:00",
-      "response_sha256": "9f24dd9d0949a9fc66553e88d14742f97c39e08c187f67356e47e9345cdbb150"
+      "fetched_at": "2026-11-30T21:26:04.323112+00:00",
+      "response_sha256": "dd8766ae0c52d947293887098cdde45142bb0e2469a808001b4eb10c4dddaa26"
     },
     {
       "ecosystem": "pypi",
@@ -510,10 +510,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 22804,
+      "downloads": 22910,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:25.378098+00:00",
-      "response_sha256": "db5a1f0ed1358cce2048a14790190848518f443f2acbdac976d53f7d9b032809"
+      "fetched_at": "2026-11-30T21:26:04.547647+00:00",
+      "response_sha256": "9e1f6352b39b1e966d75d3c74394936c866e3bd1248a47fa3cf8b14b8f15d240"
     },
     {
       "ecosystem": "pypi",
@@ -526,10 +526,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 7350,
+      "downloads": 7400,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:25.584902+00:00",
-      "response_sha256": "4f470c31e74b2ca3d19151c04209f379a8d8f6589ecc770953dc08f7c35c0bd6"
+      "fetched_at": "2026-11-30T21:26:04.766819+00:00",
+      "response_sha256": "a626b1a08d9de62090da2712318be69424f69bb8a29037bd74eb36b646ae1f60"
     },
     {
       "ecosystem": "pypi",
@@ -542,10 +542,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 34888,
+      "downloads": 35046,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:25.810301+00:00",
-      "response_sha256": "561cfc52649236e8340d654dd69c9d6c81175a310739e9ab23e7a752938d46b6"
+      "fetched_at": "2026-11-30T21:26:04.991693+00:00",
+      "response_sha256": "424b25b17746ab5088d5811b564e1c30783c4e1e312af76041451f4dc03f399e"
     },
     {
       "ecosystem": "pypi",
@@ -558,10 +558,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 13476,
+      "downloads": 13551,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:26.013751+00:00",
-      "response_sha256": "1f049702b9c28bf7404221b867137b6cda621193859b99db8b83e8f9c4401fc7"
+      "fetched_at": "2026-11-30T21:26:05.218580+00:00",
+      "response_sha256": "ff122cd379be99a7316e5268e1acd4433ecf1b9e6dc325b7dd3ab360f4d207e3"
     },
     {
       "ecosystem": "pypi",
@@ -574,10 +574,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 7184,
+      "downloads": 7282,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:26.238510+00:00",
-      "response_sha256": "12652266c8e6d63bf39f02d2322feaf986d2093d271ddf469d23ddb8621d7e4a"
+      "fetched_at": "2026-11-30T21:26:05.430056+00:00",
+      "response_sha256": "41fe728db64fe9ae36ffc55ee5c5bda170725c445b177850bf326d818b6d14f9"
     },
     {
       "ecosystem": "pypi",
@@ -590,10 +590,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 9847,
+      "downloads": 10069,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:26.465536+00:00",
-      "response_sha256": "951db783fb47ccbf2826b015c587965d1693ad38bec70e3c3f753d3021f1010b"
+      "fetched_at": "2026-11-30T21:26:05.652908+00:00",
+      "response_sha256": "1bf3a77dbed5b0ca9cb93670f586c084e574e7d0ccb28d4c2745903f1c3ebc77"
     },
     {
       "ecosystem": "pypi",
@@ -606,10 +606,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 12893,
+      "downloads": 12980,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:26.654903+00:00",
-      "response_sha256": "b5a82a03e0f0d3562b3244daf130702c1dfec0f45ce756e058dcac60d505e93d"
+      "fetched_at": "2026-11-30T21:26:05.876802+00:00",
+      "response_sha256": "279ac42f58de496ed647a5e83206ae48bcb7fe3f92eb1033b6225fa61bbec8e3"
     },
     {
       "ecosystem": "pypi",
@@ -622,10 +622,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 2996,
+      "downloads": 3036,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:26.864277+00:00",
-      "response_sha256": "321329b0558a273bc07a51d9a7ac4e7dec5727401f825b36c65b212f9952d828"
+      "fetched_at": "2026-11-30T21:26:06.094916+00:00",
+      "response_sha256": "a3cea07511ac843f039de34ad49211bfbd6acd4cbb0a1a22d15e3a4ac0c80c0f"
     },
     {
       "ecosystem": "pypi",
@@ -638,10 +638,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 15278,
+      "downloads": 15439,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:27.062929+00:00",
-      "response_sha256": "a2d6b7890d04f9672bcb291463f2bd35dc1bed30c4930dbf0419ba0301bb6094"
+      "fetched_at": "2026-11-30T21:26:06.310084+00:00",
+      "response_sha256": "55d2be09ef6a3410619c01a631ff80de02bb35d453fb30cbb5bf200fc25cdbbe"
     },
     {
       "ecosystem": "pypi",
@@ -654,10 +654,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 54352,
+      "downloads": 54472,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:27.299486+00:00",
-      "response_sha256": "ff2d175fb402f40be3b71060c89dd144521f45cc48ca4e3719d3a587bf29f6f3"
+      "fetched_at": "2026-11-30T21:26:06.533702+00:00",
+      "response_sha256": "3f9da1c8818603351883f6524e5575762dd4e0d7707156d8c29dd4371b97244d"
     },
     {
       "ecosystem": "pypi",
@@ -670,10 +670,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1818,
+      "downloads": 1871,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:27.484516+00:00",
-      "response_sha256": "0f25d402ea02f87c189c6fa25d4509f45bc5af32d0d4905bcc4bafdb9da204bc"
+      "fetched_at": "2026-11-30T21:26:06.751211+00:00",
+      "response_sha256": "ca5dcd410ba2cd0c574993124f6241e4fe9062b216e24abb71ed5d8e19cc1265"
     },
     {
       "ecosystem": "pypi",
@@ -686,10 +686,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 13129,
+      "downloads": 13190,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:27.681003+00:00",
-      "response_sha256": "759f5b525a5ef9a56d053ba3fe25d1b5650426278e15a4e7cb9e172d2ce5dd4a"
+      "fetched_at": "2026-11-30T21:26:06.965451+00:00",
+      "response_sha256": "de623d6b0c0d38a9b7852298e4ff10503afde91a38baa45ba71ee93daeca6c6b"
     },
     {
       "ecosystem": "pypi",
@@ -702,10 +702,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1800,
+      "downloads": 1835,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:27.917759+00:00",
-      "response_sha256": "2e1eb6b9aed2348e4f6f9453793b124878b0b2cee5cc3a04d456a86bed1d88cd"
+      "fetched_at": "2026-11-30T21:26:07.305505+00:00",
+      "response_sha256": "de5a800c94153c10b0e853b50fab23f5c2fa29c79991f08ea0380f8d5d72eca1"
     },
     {
       "ecosystem": "pypi",
@@ -718,10 +718,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 15203,
+      "downloads": 16081,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:28.121759+00:00",
-      "response_sha256": "abbb40ddafb2db6485781e95c1a32f89b23722c0d27a19fbbec6f639dc6189ad"
+      "fetched_at": "2026-11-30T21:26:07.506363+00:00",
+      "response_sha256": "f7c9b9fe5c96bd7397a935cedc65ffb9fdbc3379d21b54f2750d70d03a723447"
     },
     {
       "ecosystem": "pypi",
@@ -734,10 +734,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 17548,
+      "downloads": 17551,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:28.322428+00:00",
-      "response_sha256": "2808d5ade22ad67dd32ce7f80ac78fd715242fb60d2c3a5d4f878490058abc06"
+      "fetched_at": "2026-11-30T21:26:07.732966+00:00",
+      "response_sha256": "377148dc3a684b0fc221fed6c3059574b1ebcb3c00c03f53da62a2c64589e4c4"
     },
     {
       "ecosystem": "pypi",
@@ -750,10 +750,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 4616,
+      "downloads": 4660,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:28.558761+00:00",
-      "response_sha256": "f5218f5b235e9dcf6fbd648ab784dcc5394cd7a439f3f1904c743cdbda8372ee"
+      "fetched_at": "2026-11-30T21:26:07.956974+00:00",
+      "response_sha256": "983c783f9d858ffa08a65b9e11ad92d9cc367790e0714f95bcfbf6d98cb5289e"
     },
     {
       "ecosystem": "pypi",
@@ -766,10 +766,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 122581,
+      "downloads": 122779,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:28.754732+00:00",
-      "response_sha256": "ce9f7c7232a8e062ba81de7af3ec69d528a36be1c56ecf57e911474e614b95c7"
+      "fetched_at": "2026-11-30T21:26:08.174058+00:00",
+      "response_sha256": "ddc96bb49eb4366c719b13b63c4e2d5a585066ba1b63a1caa68ddb833698553d"
     },
     {
       "ecosystem": "pypi",
@@ -782,10 +782,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 8021,
+      "downloads": 8606,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:28.954781+00:00",
-      "response_sha256": "41521510f240182b84d5287ef7ce4b68e1d6b454cb97a5d18e4c87ad2dee96ad"
+      "fetched_at": "2026-11-30T21:26:08.367860+00:00",
+      "response_sha256": "4fc802c6340a730c239defe865c05bd16504aba4a780eefb41f81b8bd89b0f34"
     },
     {
       "ecosystem": "pypi",
@@ -798,10 +798,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 2791,
+      "downloads": 2815,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:29.153368+00:00",
-      "response_sha256": "c1dfbaf1760d12db9cda534f19562abeb9f40dfc3b95a5c2f87c7f1b6aca7478"
+      "fetched_at": "2026-11-30T21:26:08.596118+00:00",
+      "response_sha256": "c1311f9a1f486baa12e99b5edaafe8f24e57640abebc09f98bef247715b811d4"
     },
     {
       "ecosystem": "pypi",
@@ -814,10 +814,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 7960,
+      "downloads": 8009,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:29.385172+00:00",
-      "response_sha256": "8759a2961f1be921aaf26b0a26444c0bbc3a7892d4dae6c8a5fee5308f47497d"
+      "fetched_at": "2026-11-30T21:26:08.791022+00:00",
+      "response_sha256": "c5883eadac6298815e870df8a30f3c611f33a492c72fcddb0915d630144a184e"
     },
     {
       "ecosystem": "pypi",
@@ -830,10 +830,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 21961,
+      "downloads": 22103,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:29.596485+00:00",
-      "response_sha256": "c2f74dce4c52c96f9448bc3221500bbdaffd14067a8c317cbce72a650e0cc7a8"
+      "fetched_at": "2026-11-30T21:26:09.009305+00:00",
+      "response_sha256": "beb4d02eaa5c05e7329b69895a99e8f8b507e9ad012435f8ee8d5f2eb1410696"
     },
     {
       "ecosystem": "pypi",
@@ -846,10 +846,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1968,
+      "downloads": 2007,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:29.791166+00:00",
-      "response_sha256": "f25be0754381936a2f973329cb47535e1f21fe0cfe9142635858852de363b089"
+      "fetched_at": "2026-11-30T21:26:09.223667+00:00",
+      "response_sha256": "1a37b934b781518cffd728d4a520e8414b7fd31abf8d39af164e8b36f131d207"
     },
     {
       "ecosystem": "pypi",
@@ -862,10 +862,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1266,
+      "downloads": 1309,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:30.019495+00:00",
-      "response_sha256": "aabc9b26a320d7f971574268e0594ce1274b8f3c5cd853c106a4852a44c42515"
+      "fetched_at": "2026-11-30T21:26:09.436121+00:00",
+      "response_sha256": "08a05ff9e5485d4b41b05b47d51a0b499879eb7fb2fed22a5d8ad6c3106ada04"
     },
     {
       "ecosystem": "pypi",
@@ -878,10 +878,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 8790,
+      "downloads": 8867,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:30.227213+00:00",
-      "response_sha256": "e0ab8bb22adceccb71b2e309db6c3c309d276ef5e4fe6de5c7d37e8d6f534cf1"
+      "fetched_at": "2026-11-30T21:26:09.653913+00:00",
+      "response_sha256": "8f09db3de09823cf4bc065872cc78b6f80b3d4d02980bf93697cdc5e46bf8bfc"
     },
     {
       "ecosystem": "pypi",
@@ -894,10 +894,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 885,
+      "downloads": 909,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:30.426817+00:00",
-      "response_sha256": "4c37a8d37eb9dfbf9271b6c8a76317628260494e661e4d2d25056e0c8a633713"
+      "fetched_at": "2026-11-30T21:26:09.874038+00:00",
+      "response_sha256": "793774547d68aeab3f71de7c1a4a70087ccb96f8405502536b84a05e9a17ae93"
     },
     {
       "ecosystem": "pypi",
@@ -910,10 +910,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 2415,
+      "downloads": 2439,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:30.620295+00:00",
-      "response_sha256": "aa30ef0b8d949f302b7a9df4a21682d6f8036dac6359f64793c22d8458b15eb0"
+      "fetched_at": "2026-11-30T21:26:10.106780+00:00",
+      "response_sha256": "ee40b711054551cf19cba666fe58e0864e51f06ac47c53aba8f4bc1ce4a58569"
     },
     {
       "ecosystem": "pypi",
@@ -926,10 +926,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1099,
+      "downloads": 1125,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:30.846755+00:00",
-      "response_sha256": "564fd1e96879d74adba136c9c97bf49d99ab353deb211297fa99c23ed1802f48"
+      "fetched_at": "2026-11-30T21:26:10.336818+00:00",
+      "response_sha256": "b016a7c38facbed3bbb6643e63f4f47796cc8c888d5d6059b82147e2af420c53"
     },
     {
       "ecosystem": "pypi",
@@ -942,10 +942,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 5013,
+      "downloads": 5089,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:31.077454+00:00",
-      "response_sha256": "cba7628c4f82ae8ed4b5e27eb97e564f3fcebc1f033e20b167954341f32794df"
+      "fetched_at": "2026-11-30T21:26:10.559981+00:00",
+      "response_sha256": "91ed41c049fd0627aef66df39958c1ba79beaf00894f995ce020fa3aeb69515e"
     },
     {
       "ecosystem": "pypi",
@@ -958,10 +958,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 3063,
+      "downloads": 3121,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:31.272759+00:00",
-      "response_sha256": "9e47932b79571ae21b6cd32a67454af4c8bff47de54ec21db668c4e061e4b426"
+      "fetched_at": "2026-11-30T21:26:10.768219+00:00",
+      "response_sha256": "0ce23492a50c0d01525a77c37088f998d5f85f2b8a15782ed557bd224ab4583d"
     },
     {
       "ecosystem": "pypi",
@@ -974,10 +974,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 2535,
+      "downloads": 2572,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:31.471613+00:00",
-      "response_sha256": "a5755cdd01688c85644545bf50d29e2b14983f727e60bbfa9ece4e40dbb588c1"
+      "fetched_at": "2026-11-30T21:26:10.989597+00:00",
+      "response_sha256": "4fc10122c4607758e395597f73301f2ee6a2cc90b34f5b1a7cfd9c987a36bed0"
     },
     {
       "ecosystem": "pypi",
@@ -990,10 +990,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1421,
+      "downloads": 1455,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:31.705189+00:00",
-      "response_sha256": "41dfed00916b55f5e8030fa21a1fe2aafadff41b0e008107d1e88d168b03ee39"
+      "fetched_at": "2026-11-30T21:26:11.187079+00:00",
+      "response_sha256": "e16a32155c898182a16d2f7dc8b0cbac01082f24dcd712e7804622c5f318196f"
     },
     {
       "ecosystem": "pypi",
@@ -1006,10 +1006,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 469,
+      "downloads": 509,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:31.939459+00:00",
-      "response_sha256": "c987a5112d3a4a6c0fd760cc8443e48393761c698fc3cb571805953406fef688"
+      "fetched_at": "2026-11-30T21:26:11.402909+00:00",
+      "response_sha256": "1e0af722dc82b38bd1bf72cf023ccdd1dc439cfee9fc9e64748e9e17b1e76d65"
     },
     {
       "ecosystem": "pypi",
@@ -1022,10 +1022,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1191,
+      "downloads": 1226,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:32.166092+00:00",
-      "response_sha256": "5186036c6193c3f7468b62c0e897a191ef91bdd12c9d1560a0bab82275a834d2"
+      "fetched_at": "2026-11-30T21:26:11.629167+00:00",
+      "response_sha256": "bf675f764b5d3d09af7bf7c446f81fd8a7824b360f8cc100f12e700fc6632126"
     },
     {
       "ecosystem": "pypi",
@@ -1038,10 +1038,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 3400,
+      "downloads": 3451,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:32.381681+00:00",
-      "response_sha256": "a0beadfe92ba4ecbbe245f533db116eb279bb0f35731955dc489265d2c168a51"
+      "fetched_at": "2026-11-30T21:26:11.849531+00:00",
+      "response_sha256": "a0aa0241a9a5e2420c40b971906f1f2e5682b45b0f3af20f0f09de273e87dd74"
     },
     {
       "ecosystem": "pypi",
@@ -1054,10 +1054,10 @@
       "coverage_start": null,
       "coverage_end": null,
       "coverage": "Pepy all-time total; exact coverage dates not supplied; badge may be cached for 12 hours",
-      "downloads": 1327,
+      "downloads": 1422,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:14:32.586569+00:00",
-      "response_sha256": "9ac9032d9624693a1f9eb9ff0bd8930390351825a3496517b0696fbf1f9b1df4"
+      "fetched_at": "2026-11-30T21:26:12.056685+00:00",
+      "response_sha256": "d3c4f403f72efecf7200a0894f83ffbcbaf832539284f7e4b94bc9b7dd24ea86"
     }
   ],
   "discovery": {

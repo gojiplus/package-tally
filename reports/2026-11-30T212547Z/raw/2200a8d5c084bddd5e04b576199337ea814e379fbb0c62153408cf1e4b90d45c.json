@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/abbyyR",
+  "fetched_at": "2026-11-30T21:25:51.955882+00:00",
+  "sha256": "9b6faef9f2a4686ca664e293dfee64c97b0eb3c4016122aac72d496dae3850aa",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 30 Nov 2026 21:25:51 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-11-29\",\"downloads\":71963,\"package\":\"abbyyR\"}]"
+}

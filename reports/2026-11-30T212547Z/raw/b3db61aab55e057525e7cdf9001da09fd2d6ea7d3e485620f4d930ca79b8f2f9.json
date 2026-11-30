@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-11-29/rdomains",
+  "fetched_at": "2026-11-30T21:25:57.243035+00:00",
+  "sha256": "5cc7a5bdeadd262f4e1a6d6e5d4d7bfd6b25dcaa7fbc19bc0da941c91aa32522",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 30 Nov 2026 21:25:57 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-11-29\",\"downloads\":24234,\"package\":\"rdomains\"}]"
+}
