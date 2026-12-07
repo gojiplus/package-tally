@@ -204,6 +204,13 @@ evidence = "https://pypi.org/pypi/naampy/json"
 
 [[packages]]
 ecosystem = "pypi"
+name = "nom-de-broom"
+repository = "https://github.com/appeler/nom-de-broom"
+evidence = "https://pypi.org/pypi/nom-de-broom/json"
+note = "Discovered via PyPI accounts: soodoku; maintained by soodoku."
+
+[[packages]]
+ecosystem = "pypi"
 name = "notnews"
 repository = "https://github.com/notnews/notnews"
 evidence = "https://pypi.org/pypi/notnews/json"

@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-12-06/clarifai",
+  "fetched_at": "2026-12-07T21:54:11.560523+00:00",
+  "sha256": "150930c2cf6b0769349261a86285f4f2634d396e702a0e98d0fa1cf40f2a7a61",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 07 Dec 2026 21:54:11 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-12-06\",\"downloads\":46662,\"package\":\"clarifai\"}]"
+}

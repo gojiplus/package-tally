@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/last-day",
+  "fetched_at": "2026-12-07T21:54:06.522841+00:00",
+  "sha256": "87d14dfa4f638fe4f56cbc109f2c9a77f9ea3162781bbde12fcf2fbbbce3431b",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 07 Dec 2026 21:54:06 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2026-12-06\",\"end\":\"2026-12-06\",\"downloads\":4708287}]"
+}

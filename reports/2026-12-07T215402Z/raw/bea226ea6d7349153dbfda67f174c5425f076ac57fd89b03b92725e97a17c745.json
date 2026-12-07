@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-12-06/aws.alexa",
+  "fetched_at": "2026-12-07T21:54:08.221772+00:00",
+  "sha256": "abada38e2e96268e109fc09e7d0a8078e019b893d2777d5be6eb4ed07111e414",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 07 Dec 2026 21:54:08 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-12-06\",\"downloads\":274474,\"package\":\"aws.alexa\"}]"
+}

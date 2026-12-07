@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-12-06/captr",
+  "fetched_at": "2026-12-07T21:54:10.320562+00:00",
+  "sha256": "4fada1040bd57be06b1dd08dc6867a9c824d04e8fb7f47f8beb3318603ae32da",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 07 Dec 2026 21:54:10 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-12-06\",\"downloads\":46096,\"package\":\"captr\"}]"
+}

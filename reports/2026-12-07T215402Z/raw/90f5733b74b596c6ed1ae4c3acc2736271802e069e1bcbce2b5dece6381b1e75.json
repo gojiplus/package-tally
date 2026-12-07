@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-12-06/tubern",
+  "fetched_at": "2026-12-07T21:54:15.268949+00:00",
+  "sha256": "c844f40d54d158a90862754bb2fb65d5076a74937e54f7dfe7971149085f2663",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 07 Dec 2026 21:54:15 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-12-06\",\"downloads\":29348,\"package\":\"tubern\"}]"
+}
