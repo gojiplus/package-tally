@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-12-13/guess",
+  "fetched_at": "2026-12-15T05:07:11.912442+00:00",
+  "sha256": "72fc4a72becf0eda0832e3e9967f89603b2f9df2395c7582123e36276fe3c9d3",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Tue, 15 Dec 2026 05:07:11 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-12-13\",\"downloads\":34565,\"package\":\"guess\"}]"
+}

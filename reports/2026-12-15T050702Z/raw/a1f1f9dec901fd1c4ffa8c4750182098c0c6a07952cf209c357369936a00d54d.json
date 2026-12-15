@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-12-13/idcheck",
+  "fetched_at": "2026-12-15T05:07:12.066310+00:00",
+  "sha256": "46b0d55e233f16e55a3026d1a8e4f33ec9f52360b9e12b838efe1f3ff7686cbb",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Tue, 15 Dec 2026 05:07:12 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-12-13\",\"downloads\":190,\"package\":\"idcheck\"}]"
+}

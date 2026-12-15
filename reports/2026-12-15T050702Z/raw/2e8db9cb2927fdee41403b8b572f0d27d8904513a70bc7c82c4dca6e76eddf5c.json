@@ -1,0 +1,9 @@
+{
+  "url": "https://cranlogs.r-pkg.org/downloads/total/2012-10-01:2026-12-13/tuber",
+  "fetched_at": "2026-12-15T05:07:13.643011+00:00",
+  "sha256": "a482832fd6ae21673db110795dc0c7c9decc4c0cec1aa06e0a9eb1982d53702e",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Tue, 15 Dec 2026 05:07:13 GMT",
+  "cache_age": null,
+  "body": "[{\"start\":\"2012-10-01\",\"end\":\"2026-12-13\",\"downloads\":112635,\"package\":\"tuber\"}]"
+}

@@ -30,9 +30,23 @@ note = "Archived CRAN package; historical downloads included."
 
 [[packages]]
 ecosystem = "cran"
+name = "dialtone"
+repository = "https://github.com/gojiplus/dialtone"
+evidence = "https://cran.r-project.org/web/packages/dialtone/index.html"
+note = "Discovered through CRAN author/maintainer search; identity matched."
+
+[[packages]]
+ecosystem = "cran"
 name = "guess"
 repository = "https://github.com/finite-sample/guess"
 evidence = "https://cran.r-project.org/web/packages/guess/index.html"
+
+[[packages]]
+ecosystem = "cran"
+name = "idcheck"
+repository = "https://github.com/gojiplus/idcheck"
+evidence = "https://cran.r-project.org/web/packages/idcheck/index.html"
+note = "Discovered through CRAN author/maintainer search; identity matched."
 
 [[packages]]
 ecosystem = "cran"
